@@ -1,0 +1,11 @@
+body { font-family: Inter, Arial, sans-serif; margin: 0; padding: 2rem; background: #f6f8fa; }
+.app { max-width: 1000px; margin: 0 auto; }
+.cards { display: flex; gap: 1rem; }
+.card { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); flex:1; }
+h1 { margin-bottom: 1rem; }
+.buttons { display:flex; gap: 0.5rem; margin-bottom: 0.8rem; }
+button { padding: 0.5rem 0.8rem; cursor: pointer; border-radius: 6px; border: 1px solid #ddd; background: #fff; }
+.result pre { max-height: 240px; overflow: auto; background: #f0f0f0; padding: 0.5rem; border-radius: 6px; }
+.hint { color: #666; }
+.message { margin-top: 1rem; color: red; }
+.footer { margin-top: 1.2rem; color: #333; font-size: 0.9rem; }
