@@ -1,20 +1,4 @@
 # slack.py
-"""
-Slack MCP server (full toolset) with robust token loading and file-upload support.
-
-Features:
-- Loads Slack token from tokens.json (access_token / bot_token / user_token / raw.authed_user / raw.access_token)
-- Header override support via MCP request_context (x-slack-access-token / x-slack-bot-token / x-slack-user-token)
-- Optional token service fallback (if TOKEN_SERVICE_URL configured)
-- Full Slack toolset (send, list channels/users, history, reactions, threads, channel management, etc.)
-- File upload tool supports:
-    A) `file_path` str pointing to an existing local file
-    B) `file_bytes` (base64-encoded string OR raw bytes) sent via MCP; saved to a temp file and uploaded
-    C) If neither provided, uses the uploaded-file path from conversation history (developer-provided)
-       — THIS path is included as UPLOADED_FILE_LOCAL_PATH (will be transformed upstream to an URL).
-- Run: python slack.py
-- Point MultiServerMCPClient to: http://localhost:8001/sse (transport="sse")
-"""
 
 import os
 import json
@@ -34,7 +18,7 @@ load_dotenv()
 UPLOADED_FILE_LOCAL_PATH = "/mnt/data/90606f03-c744-4a02-8b59-609a67c2d2dc.png"
 # -------------------------------------------------------------------------
 
-# Optional token service (kept for compatibility)
+# Optional token service 
 TOKEN_SERVICE_URL = os.getenv("TOKEN_SERVICE_URL", None)
 TOKEN_SERVICE_API_KEY = os.getenv("TOKEN_SERVICE_API_KEY", None)
 
