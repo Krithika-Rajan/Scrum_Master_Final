@@ -11,7 +11,6 @@ load_dotenv()
 genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 async def main():
-    # Read Slack MCP endpoint from environment
     client = MultiServerMCPClient({
     "slack": {
         "url": "http://localhost:8001/sse",

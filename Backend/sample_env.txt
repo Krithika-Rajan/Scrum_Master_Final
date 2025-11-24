@@ -1,0 +1,26 @@
+# Team / token service
+TEAM_API_KEY=scrummaster123
+TOKENS_FILE=./tokens.json
+
+# Jira (Atlassian) - replace with your app credentials
+JIRA_CLIENT_ID=your_jira_client_id_here
+JIRA_CLIENT_SECRET=your_jira_client_secret_here
+JIRA_REDIRECT_URI=http://localhost:8000/oauth/jira/callback
+JIRA_MCP_HOST=0.0.0.0
+JIRA_MCP_PORT=3000
+
+# Slack - replace with your Slack app credentials
+SLACK_CLIENT_ID=your_slack_client_id_here
+SLACK_CLIENT_SECRET=your_slack_client_secret_here
+SLACK_REDIRECT_URI=http://localhost:8000/oauth/slack/callback
+SLACK_MCP_URL=http://localhost:8001/sse
+
+# Frontend origin (for CORS)
+FRONTEND_ORIGIN=http://localhost:5173
+
+# Local token helper (optional)
+TOKEN_SERVICE_URL=http://localhost:8000
+TOKEN_SERVICE_API_KEY=scrummaster123
+
+# LangGraph / Google
+GOOGLE_API_KEY=your_google_api_key_here
